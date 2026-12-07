@@ -1,128 +1,132 @@
 
-<!-- PROFILE HEADER -->
+<!-- ================= HEADER ================= -->
+
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0F172A,100:2563EB&text=Mohammed%20Yousuf&fontColor=FFFFFF&fontSize=55&fontAlignY=45&desc=GenAI%20Developer%20%7C%20AI%20%26%20Software%20Development&descAlignY=65&descSize=17" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:0B1120,50:172554,100:1D4ED8&text=MOHAMMED%20YOUSUF&fontColor=FFFFFF&fontSize=48&fontAlignY=42&desc=GENAI%20DEVELOPER%20%7C%20AI%20AND%20SOFTWARE%20DEVELOPMENT&descSize=15&descAlignY=65&animation=fadeIn" width="100%" alt="Mohammed Yousuf Profile Banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+AI-powered+applications;Exploring+LLMs+%26+Generative+AI;Learning+RAG+%26+AI+Agents;Turning+ideas+into+real-world+projects" />
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=750&height=55&lines=GenAI+Developer+in+Progress;Building+Intelligent+AI+Applications;Exploring+LLMs+and+RAG+Systems;Developing+AI-Powered+Solutions;Turning+Ideas+Into+Technology" alt="Animated Introduction"/>
 
 </div>
 
+
 ---
+
+<!-- ================= ABOUT ME ================= -->
 
 ## 👨‍💻 About Me
 
-Hi, I'm **Mohammed Yousuf**, an aspiring GenAI Developer interested in building intelligent applications and practical software solutions.
+Hi, I'm **Mohammed Yousuf**, an aspiring GenAI Developer passionate about building intelligent applications and exploring modern technologies.
 
-- 🤖 Exploring Generative AI, LLMs and AI Agents.
-- 🧠 Learning Retrieval-Augmented Generation (RAG).
-- 💻 Developing projects using Python and modern technologies.
+- 🤖 Interested in Generative AI, LLMs and AI Agents.
+- 🧠 Exploring Retrieval-Augmented Generation (RAG).
+- 💻 Building applications using Python and modern development tools.
 - 🚀 Interested in AI Engineering and Software Development.
-- 📚 Always learning and experimenting with new technologies.
+- 🌱 Continuously learning and building practical projects.
 
 ---
+
+<!-- ================= TECH STACK ================= -->
 
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-### Languages
+### Languages & Web Technologies
 
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css,mysql" />
+<br/>
+
+<img src="https://skillicons.dev/icons?i=python,html,css,js,mysql&theme=dark" height="65" alt="Python HTML CSS JavaScript and MySQL icons"/>
+
+<br/><br/>
 
 ### Tools & Technologies
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,streamlit,fastapi,linux" />
+<br/>
+
+<img src="https://skillicons.dev/icons?i=github,git,vscode,fastapi,streamlit,colab&theme=dark" height="65" alt="GitHub Git VS Code FastAPI Streamlit and Google Colab icons"/>
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+<!-- ================= FEATURED PROJECT ================= -->
 
-### 1. Question Answering on Custom Documents (RAG)
-
-An AI-powered application that allows users to ask questions about their own documents using Retrieval-Augmented Generation.
-
-**Technologies:** Python, Streamlit, FAISS, Hugging Face, Gemini API.
-
-[View Project →](https://github.com/Yousuff03/QA-ON-CUSTOM-DOCUMENTS-WITH-RAG)
-
-### 2. Digital Notes App
-
-A personal productivity application focused on organizing notes, Markdown support and AI-powered note summarization.
-
-### 3. Weather Forecasting Application
-
-A weather application exploring forecasting and machine learning concepts.
-
----
-
-## 🌱 Currently Exploring
-
-- Generative AI
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- AI Agents and Automation
-- FastAPI and Backend Development
-
----
-
-## 📊 GitHub Statistics
+## 🚀 Featured Project
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Yousuff03&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+### 📄 Question Answering on Custom Documents (RAG)
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yousuff03&layout=compact&theme=tokyonight&hide_border=true" />
+An AI-powered document question-answering application that allows users to upload their own documents and retrieve relevant answers using Retrieval-Augmented Generation.
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Yousuff03&theme=tokyonight&hide_border=true" />
+<br/>
+
+**Technologies Used**
+
+`Python` `Streamlit` `FAISS` `Hugging Face` `Gemini API`
+
+<br/>
+
+<a href="https://github.com/Yousuff03/QA-ON-CUSTOM-DOCUMENTS-WITH-RAG">
+
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="View RAG project on GitHub"/>
+
+</a>
 
 </div>
 
 ---
+
+<!-- ================= CURRENTLY LEARNING ================= -->
+
+## 🌱 Currently Learning
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Generative%20AI-0B1120?style=for-the-badge&logo=googlegemini&logoColor=8AB4F8" alt="Generative AI"/>
+
+<img src="https://img.shields.io/badge/Large%20Language%20Models-0B1120?style=for-the-badge&logo=openai&logoColor=white" alt="Large Language Models"/>
+
+<img src="https://img.shields.io/badge/RAG%20Systems-0B1120?style=for-the-badge&logo=databricks&logoColor=white" alt="RAG Systems"/>
+
+<img src="https://img.shields.io/badge/AI%20Agents-0B1120?style=for-the-badge&logo=probot&logoColor=white" alt="AI Agents"/>
+
+<img src="https://img.shields.io/badge/Backend%20Development-0B1120?style=for-the-badge&logo=fastapi&logoColor=white" alt="Backend Development"/>
+
+</div>
+
+---
+
+<!-- ================= CONNECT ================= -->
 
 ## 🤝 Connect With Me
 
 <div align="center">
 
 <a href="https://yousufprotfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
 </a>
 
 <a href="https://www.linkedin.com/in/mohammed-yousuf-908046297/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <a href="mailto:yousufmohmed46@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 </div>
 
 ---
 
+<!-- ================= FOOTER ================= -->
+
 <div align="center">
 
-### 💡 Building. Learning. Improving.
-
-*Thanks for visiting my GitHub profile!*
+<img src="https://capsule-render.vercel.app/api?type=rect&height=90&color=0:0B1120,100:1D4ED8&text=BUILDING.%20LEARNING.%20IMPROVING.&fontColor=FFFFFF&fontSize=20&fontAlignY=55" width="100%" alt="Building Learning Improving footer"/>
 
 </div>
-
-
-
-<!--
-**Yousuff03/Yousuff03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
