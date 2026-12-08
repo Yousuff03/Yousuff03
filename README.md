@@ -83,7 +83,7 @@ An AI-powered document question-answering application that allows users to uploa
 
 <!-- ================= CURRENTLY LEARNING ================= -->
 
-## 🌱 Currently Learning
+## 🌱 Currently Working With
 
 <div align="center">
 
